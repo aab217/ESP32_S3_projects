@@ -1,6 +1,77 @@
+# Build artifacts and directories
 build/
+**/build/
+*.o
+*.a
+*.out
+*.exe
+
+# ESP-IDF specific
 sdkconfig
 sdkconfig.old
 dependencies.lock
 managed_components/
+*.bin
+*.elf
+*.map
+flasher_args.json
+
+# ESP-IDF dependencies
+/components/.idf/
+**/components/.idf/
+.espressif/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+venv/
+.venv/
+env/
+
+# Language servers
+.clangd/
+.ccls-cache/
+compile_commands.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.directory
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Log files
+*.log
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User-specific
+*.user
+*.workspace
+*.suo
+*.sln.docstates
+
+# Project specific
 Wi-Fi/main/inc/private.h
+main/inc/private.h
+esp32_data.csv
